@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>Naresha C K — Resume</title>
+  <style>
+    :root {
+      --ink: #1c2825;
+      --muted: #52615b;
+      --green: #245c49;
+      --line: #d9ddd5;
+      --paper: #f5f4ef;
+      --white: #fffefa;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 36px 18px; background: var(--paper); color: var(--ink); font: 14px/1.5 Arial, Helvetica, sans-serif; }
+    .toolbar { display: flex; width: min(800px, 100%); justify-content: space-between; gap: 12px; margin: 0 auto 16px; }
+    .toolbar a, .toolbar button {
+      display: inline-flex; min-height: 40px; align-items: center; padding: 0 15px;
+      border: 1px solid var(--line); border-radius: 30px; background: var(--white);
+      color: var(--ink); font: 700 12px Arial, Helvetica, sans-serif; text-decoration: none; cursor: pointer;
+    }
+    .toolbar button { border-color: var(--green); background: var(--green); color: white; }
+    .resume { width: min(800px, 100%); margin: auto; padding: 42px 48px; border: 1px solid var(--line); background: var(--white); }
+    h1 { margin: 0 0 3px; font-size: 30px; letter-spacing: -.04em; }
+    .headline { margin: 0 0 9px; color: var(--green); font-size: 13px; font-weight: 700; }
+    .contact { margin: 0; color: var(--muted); font-size: 11px; }
+    .contact a { color: inherit; text-decoration: none; }
+    section { margin-top: 21px; }
+    h2 { margin: 0 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line); color: var(--green); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+    p { margin: 0; }
+    .summary { color: var(--muted); font-size: 12px; }
+    .skill-line { margin: 4px 0; font-size: 11px; }
+    .skill-line strong { color: var(--ink); }
+    .entry { margin: 0 0 11px; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-head { display: flex; justify-content: space-between; gap: 14px; }
+    .entry h3 { margin: 0; font-size: 12px; }
+    .entry-meta { color: var(--muted); font-size: 10px; white-space: nowrap; }
+    .entry-sub { margin: 2px 0 4px; color: var(--muted); font-size: 10px; }
+    ul { margin: 4px 0 0; padding-left: 17px; color: var(--muted); font-size: 10px; }
+    li { margin: 2px 0; }
+    .inline { color: var(--muted); font-size: 10px; }
+    @media (max-width: 560px) {
+      body { padding: 16px 10px; }
+      .resume { padding: 28px 22px; }
+      .entry-head { display: block; }
+      .entry-meta { display: block; }
+    }
+    @media print {
+      @page { size: A4; margin: 13mm; }
+      body { padding: 0; background: white; font-size: 10pt; }
+      .toolbar { display: none; }
+      .resume { width: 100%; padding: 0; border: 0; }
+      section { margin-top: 16px; break-inside: avoid; }
+      .entry { break-inside: avoid; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="NARESHA.HTML">← Portfolio</a>
+    <button type="button" onclick="window.print()">Print / save as PDF</button>
+  </div>
+  <main class="resume">
+    <header>
+      <h1>NARESHA C K</h1>
+      <p class="headline">Fresher | Software Development &amp; Data Science</p>
+      <p class="contact">Chikkaballapura, Karnataka 563123 · <a href="tel:+918123019763">+91 81230 19763</a> · <a href="mailto:cknaresh989@gmail.com">cknaresh989@gmail.com</a> · <a href="https://www.linkedin.com/in/naresha-c-k-86a3882a7">LinkedIn</a></p>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">2026 Information Science and Engineering graduate with a four-month Data Science &amp; ML internship. Built projects using Python, Flask, OpenCV, Java and MySQL. Seeking a fresher role in software development or data.</p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <p class="skill-line"><strong>Languages:</strong> Python, Java, JavaScript, SQL</p>
+      <p class="skill-line"><strong>Databases:</strong> MySQL, SQLite</p>
+      <p class="skill-line"><strong>Libraries &amp; frameworks:</strong> Pandas, NumPy, Scikit-learn, Flask, OpenCV</p>
+      <p class="skill-line"><strong>Tools:</strong> Git, GitHub, HTML, CSS, VS Code, IntelliJ IDEA</p>
+      <p class="skill-line"><strong>Core subjects:</strong> Data Structures &amp; Algorithms, Database Systems, Operating Systems, Networks</p>
+    </section>
+
+    <section>
+      <h2>Internship</h2>
+      <div class="entry">
+        <div class="entry-head"><h3>Data Science &amp; ML Intern — Take It Smart Pvt. Ltd.</h3><span class="entry-meta">Sept 2025 – Jan 2026</span></div>
+        <p class="entry-sub">Bengaluru, Karnataka</p>
+        <ul>
+          <li>Built preprocessing pipelines to turn raw data into clean, model-ready datasets.</li>
+          <li>Ran exploratory data analysis with Pandas and NumPy to find trends and anomalies.</li>
+          <li>Built and cross-validated Scikit-learn models and compared their performance.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="entry">
+        <div class="entry-head"><h3>Anti-Counterfeiting Product Verification</h3><span class="entry-meta">Python · Flask · SQLite · OpenCV</span></div>
+        <ul>
+          <li>Assigned every product a unique QR ID, scanned with OpenCV, to help catch fake products.</li>
+          <li>Added one-time server-side tokens so each code can be verified only once.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="entry-head"><h3>Bank Management System</h3><span class="entry-meta">Java · JDBC · MySQL</span></div>
+        <ul>
+          <li>Built a console app for deposits, withdrawals, balance updates and transaction history.</li>
+          <li>Used JDBC with MySQL to persist account data between sessions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head"><h3>B.E. in Information Science and Engineering</h3><span class="entry-meta">2022 – 2026 · CGPA 7.88</span></div>
+        <p class="entry-sub">Akshaya Institute of Technology, Tumkur, Karnataka</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head"><h3>PUC (Science, CBSE)</h3><span class="entry-meta">2020 – 2022 · 63.2%</span></div>
+        <p class="entry-sub">Jawahar Navodaya Vidyalaya, Yenigadale, Karnataka</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head"><h3>SSLC</h3><span class="entry-meta">2018 – 2020 · 83.52%</span></div>
+        <p class="entry-sub">Government High School, Batlahalli, Chintamani, Karnataka</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications &amp; Languages</h2>
+      <p class="inline">Data Science for Everyone — Reliance Foundation · Front-End Development, Basic Python and JavaScript — Infosys Springboard</p>
+      <p class="inline" style="display:block;margin-top:5px"><strong>Languages:</strong> Kannada (Native), Telugu (Fluent), English (Professional Working Proficiency)</p>
+    </section>
+  </main>
+</body>
+</html>
