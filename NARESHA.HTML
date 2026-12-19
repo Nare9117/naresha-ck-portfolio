@@ -279,6 +279,39 @@
     .bank-balance { color: #263b32; font: 20px var(--serif); }
     .bank-row { height: 5px; border-radius: 10px; background: #e5e9e0; }
     .bank-row.short { width: 63%; }
+    .performance-chart {
+      display: flex;
+      width: 210px;
+      height: 94px;
+      align-items: end;
+      justify-content: center;
+      gap: 12px;
+      padding: 14px 18px 0;
+      border-bottom: 1px solid #b9c9ad;
+    }
+    .performance-chart span { width: 25px; border-radius: 4px 4px 0 0; background: #73945e; }
+    .performance-chart span:nth-child(1) { height: 35%; }
+    .performance-chart span:nth-child(2) { height: 58%; }
+    .performance-chart span:nth-child(3) { height: 46%; }
+    .performance-chart span:nth-child(4) { height: 82%; }
+    .performance-chart span:nth-child(5) { height: 68%; }
+    .shop-window {
+      display: grid;
+      width: 220px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 9px;
+      padding: 13px;
+      border: 1px solid #d8d9d2;
+      border-radius: 7px;
+      background: #fffefa;
+      box-shadow: 0 12px 24px rgba(28, 40, 37, .1);
+      transform: rotate(-2deg);
+    }
+    .shop-product { height: 62px; border-radius: 5px; background: #e9eee2; }
+    .shop-product:nth-child(2) { background: #eadfd4; }
+    .shop-product:nth-child(3) { background: #e7e8e2; }
+    .shop-line { height: 5px; grid-column: span 2; border-radius: 10px; background: #dfe4db; }
+    .shop-price { width: 30px; height: 5px; justify-self: end; border-radius: 10px; background: #86a26e; }
     .project-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 9px; }
     .project-index { color: #819087; font-size: 10px; font-weight: 700; letter-spacing: .1em; }
     .project h3 { margin: 0; font: 27px/1.15 var(--serif); letter-spacing: -.035em; }
@@ -445,7 +478,7 @@
       <div class="wrap">
         <div class="section-heading">
           <div><p class="eyebrow">Selected work</p><h2>Projects with purpose.</h2></div>
-          <p>Two practical builds exploring verification workflows, application logic and persistent data.</p>
+          <p>Projects exploring software development, data analysis and practical applications.</p>
         </div>
         <div class="project-grid">
           <article class="project">
@@ -463,6 +496,20 @@
             <h3>Bank Management<br>System</h3>
             <p class="project-description">A console-based banking application for deposits, withdrawals, balance updates and transaction history, with account data persisted in a MySQL database.</p>
             <div class="tags"><span class="tag">Java</span><span class="tag">JDBC</span><span class="tag">MySQL</span></div>
+          </article>
+          <article class="project">
+            <div class="project-visual" aria-hidden="true"><div class="performance-chart"><span></span><span></span><span></span><span></span><span></span></div></div>
+            <div class="project-top"><span class="project-index">PROJECT 03</span></div>
+            <h3>Student Performance<br>Prediction</h3>
+            <p class="project-description">A Python project that analyzes student data and predicts academic performance, applying data analysis and machine learning concepts.</p>
+            <div class="tags"><span class="tag">Python</span></div>
+          </article>
+          <article class="project">
+            <div class="project-visual" aria-hidden="true"><div class="shop-window"><div class="shop-product"></div><div class="shop-product"></div><div class="shop-product"></div><div class="shop-line"></div><div class="shop-price"></div></div></div>
+            <div class="project-top"><span class="project-index">PROJECT 04</span></div>
+            <h3>E-commerce<br>Website</h3>
+            <p class="project-description">An e-commerce project exploring the core experience of browsing products and shopping online.</p>
+            <div class="tags"><span class="tag">E-commerce</span></div>
           </article>
         </div>
       </div>
